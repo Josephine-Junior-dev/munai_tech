@@ -44,3 +44,5 @@
 .mt-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media(max-width:1000px){.mt-kpis{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.mt-two-col{grid-template-columns:1fr}.mt-toolbar{align-items:flex-start;flex-direction:column}.mt-toolbar .button{width:100%}.mt-kpis{grid-template-columns:1fr 1fr}.mt-modal{padding:19px}.mt-form-grid{grid-template-columns:1fr 1fr}}
+
+.product-card-link{display:block;height:100%;color:inherit}.product-card-link:focus-visible{outline:3px solid var(--green-dark);outline-offset:5px;border-radius:12px}.product-card:has(.product-card-link){cursor:pointer}.product-card-link .card-foot{color:var(--green-dark)}
